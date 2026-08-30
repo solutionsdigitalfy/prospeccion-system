@@ -1,0 +1,20 @@
+# Dependencias
+node_modules/
+package-lock.yaml
+
+# Prisma
+.prisma/
+schema.prisma
+
+# Base de datos SQLite
+*.env
+*.sqlite
+
+# WhatsApp session
+.wagon/
+
+# Logs
+*.log
+
+# Entorno
+.env

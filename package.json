@@ -1,0 +1,12 @@
+{
+  "name": "prospeccion-system",
+  "version": "1.0.0",
+  "description": "Sistema automatizado de prospección local con WhatsApp, scraping y CRM",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "nodemon src/app.js",
+    "start": "node src/app.js"
+  },
+  "author": "solutionsdigitalfy",
+  "license": "MIT"
+}
